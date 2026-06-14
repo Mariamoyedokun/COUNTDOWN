@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Before the Next Chapter | Countdown & Digital Time Capsule</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="An emotional, minimal digital countdown and time capsule before a personal milestone. Seal a letter for Future Mariam before the current chapter closes.">
+    <meta name="keywords" content="countdown, time capsule, personal milestone, Mariam, future letter, digital experience">
+    <meta name="author" content="Antigravity">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Before the Next Chapter">
+    <meta property="og:description" content="An emotional, minimal digital countdown and time capsule. Seal a letter for Future Mariam before the current chapter closes.">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Before the Next Chapter">
+    <meta property="twitter:description" content="An emotional, minimal digital countdown and time capsule. Seal a letter for Future Mariam before the current chapter closes.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Outfit:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Interactive Particle Background -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- Glowing Background Orbs -->
+    <div class="glow-orb orb-purple" id="orb-1"></div>
+    <div class="glow-orb orb-gold" id="orb-2"></div>
+    <div class="glow-orb orb-navy" id="orb-3"></div>
+
+    <!-- Immersive Audio Experience Floating Toggle -->
+    <button class="audio-toggle" id="audio-toggle" aria-label="Toggle ambient experience music">
+        <span class="audio-icon-container">
+            <svg class="audio-icon play-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+            </svg>
+            <svg class="audio-icon mute-icon hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <line x1="22" y1="9" x2="16" y2="15"></line>
+                <line x1="16" y1="9" x2="22" y2="15"></line>
+            </svg>
+        </span>
+        <span class="audio-text">Soundscape Off</span>
+    </button>
+
+    <!-- Scroll Indicator (Top progress bar) -->
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+
+    <!-- App Wrapper -->
+    <main class="app-container">
+
+        <!-- ================= HERO SECTION ================= -->
+        <section class="section hero-section" id="hero">
+            <div class="glass-card hero-card fade-in">
+                
+                <div class="card-glow-overlay"></div>
+
+                <div class="milestone-badge">
+                    <span class="badge-dot"></span>
+                    <span class="badge-text">Chapter Counting Down</span>
+                </div>
+
+                <h1 class="main-title">
+                    <span class="title-top">Before the</span>
+                    <span class="title-highlight">Next Chapter</span>
+                </h1>
+
+                <!-- Countdown Timer -->
+                <div class="countdown-container" id="countdown">
+                    <!-- Days -->
+                    <div class="countdown-item">
+                        <div class="time-box">
+                            <span class="time-number" id="days">00</span>
+                            <div class="time-shine"></div>
+                        </div>
+                        <span class="time-label">Days</span>
+                    </div>
+
+                    <!-- Hours -->
+                    <div class="countdown-item">
+                        <div class="time-box">
+                            <span class="time-number" id="hours">00</span>
+                            <div class="time-shine"></div>
+                        </div>
+                        <span class="time-label">Hours</span>
+                    </div>
+
+                    <!-- Minutes -->
+                    <div class="countdown-item">
+                        <div class="time-box">
+                            <span class="time-number" id="minutes">00</span>
+                            <div class="time-shine"></div>
+                        </div>
+                        <span class="time-label">Minutes</span>
+                    </div>
+
+                    <!-- Seconds -->
+                    <div class="countdown-item">
+                        <div class="time-box">
+                            <span class="time-number" id="seconds">00</span>
+                            <div class="time-shine"></div>
+                        </div>
+                        <span class="time-label">Seconds</span>
+                    </div>
+                </div>
+
+                <!-- Emotional Narrative -->
+                <p class="narrative-text">
+                    "Every chapter changes us. Before this one closes, leave a note for the Mariam who will exist in the future."
+                </p>
+
+                <!-- Mission Callout -->
+                <div class="mission-callout">
+                    <span class="sparkle">✨</span>
+                    <span class="mission-text">You have one mission before the chapter ends.</span>
+                </div>
+
+                <!-- Primary CTA Button -->
+                <div class="cta-container">
+                    <a href="https://forms.gle/SzCvsNMidUfLYDgCA" target="_blank" rel="noopener noreferrer" class="cta-button btn-gold" id="seal-letter-btn">
+                        <span class="btn-shine"></span>
+                        <span class="btn-content">
+                            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"></path>
+                                <path d="M7 12H17"></path>
+                                <path d="M12 7L17 12L12 17"></path>
+                            </svg>
+                            Seal a Letter
+                        </span>
+                    </a>
+                </div>
+
+                <!-- Scroll Down Prompt -->
+                <a href="#about" class="scroll-down-arrow" aria-label="Scroll to next section">
+                    <span class="scroll-line"></span>
+                    <span class="scroll-arrow-text">Meet Mariam</span>
+                    <svg class="arrow-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 9l6 6 6-6"></path>
+                    </svg>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- ================= WHO IS MARIAM SECTION ================= -->
+        <section class="section about-section" id="about">
+            <div class="glass-card about-card fade-in">
+                
+                <div class="card-glow-overlay"></div>
+
+                <h2 class="section-title">
+                    <span class="title-prefix">Discover</span>
+                    <span class="title-main">Who Is Mariam?</span>
+                </h2>
+
+                <p class="section-subtext">
+                    A glimpse into the mind of a girl navigating her dreams, crafting her stories, and standing on the edge of tomorrow.
+                </p>
+
+                <!-- Personality Grid -->
+                <div class="personality-grid">
+                    
+                    <!-- Statement 1: Wealth & Dreams -->
+                    <div class="personality-card" data-index="1">
+                        <div class="card-border-glow"></div>
+                        <div class="personality-icon-wrapper">
+                            <span class="personality-icon gold-glow">💸</span>
+                        </div>
+                        <div class="personality-content">
+                            <h3>Visions & Ambition</h3>
+                            <p>Mariam has expensive dreams and a healthy appreciation for money.</p>
+                        </div>
+                    </div>
+
+                    <!-- Statement 2: Gaming -->
+                    <div class="personality-card" data-index="2">
+                        <div class="card-border-glow"></div>
+                        <div class="personality-icon-wrapper">
+                            <span class="personality-icon purple-glow">🎮</span>
+                        </div>
+                        <div class="personality-content">
+                            <h3>Immersive Worlds</h3>
+                            <p>She enjoys gaming and thinks about games often.</p>
+                        </div>
+                    </div>
+
+                    <!-- Statement 3: Creations -->
+                    <div class="personality-card" data-index="3">
+                        <div class="card-border-glow"></div>
+                        <div class="personality-icon-wrapper">
+                            <span class="personality-icon gold-glow">🧶</span>
+                        </div>
+                        <div class="personality-content">
+                            <h3>Dual Crafter</h3>
+                            <p>Sometimes she creates things with yarn, sometimes with code.</p>
+                        </div>
+                    </div>
+
+                    <!-- Statement 4: Growth -->
+                    <div class="personality-card" data-index="4">
+                        <div class="card-border-glow"></div>
+                        <div class="personality-icon-wrapper">
+                            <span class="personality-icon purple-glow">✨</span>
+                        </div>
+                        <div class="personality-content">
+                            <h3>Constant Evolution</h3>
+                            <p>She is always learning and evolving through life.</p>
+                        </div>
+                    </div>
+
+                    <!-- Statement 5: Future Wealth -->
+                    <div class="personality-card" data-index="5">
+                        <div class="card-border-glow"></div>
+                        <div class="personality-icon-wrapper">
+                            <span class="personality-icon gold-glow">📈</span>
+                        </div>
+                        <div class="personality-content">
+                            <h3>Generational Wealth</h3>
+                            <p>She wants Future Mariam to be richer than Current Mariam.</p>
+                        </div>
+                    </div>
+
+                    <!-- Statement 6: Just a Girl -->
+                    <div class="personality-card" data-index="6">
+                        <div class="card-border-glow"></div>
+                        <div class="personality-icon-wrapper">
+                            <span class="personality-icon purple-glow">🌙</span>
+                        </div>
+                        <div class="personality-content">
+                            <h3>One Step at a Time</h3>
+                            <p>Mariam is just a girl living one chapter at a time.</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Current Status Badge -->
+                <div class="status-box">
+                    <div class="status-content">
+                        <div class="status-indicator">
+                            <span class="pulse-ring"></span>
+                            <span class="pulse-core"></span>
+                        </div>
+                        <span class="status-label">Current Status:</span>
+                        <span class="status-text">Just a girl with a countdown and a dream.</span>
+                    </div>
+                </div>
+
+                <!-- Footer back-to-top or subtle link -->
+                <div class="about-footer">
+                    <a href="#hero" class="back-to-top-btn" aria-label="Scroll back to countdown">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 15l-6-6-6 6"></path>
+                        </svg>
+                        Return to Countdown
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Copyright -->
+    <footer class="footer-minimal">
+        <p>&copy; 2026. Before The Next Chapter. Crafted with mystery and anticipation.</p>
+    </footer>
+
+    <!-- Custom Script -->
+    <script src="script.js"></script>
+</body>
+</html>
